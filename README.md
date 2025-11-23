@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Nandkishor B. Chaugule**
 
-**WordPress Developer | Front-End Developer | Web Designer**
+**Front-End Developer | Wordpress Developer | Aspiring Data Analyst**
 
 With 15+ years of experience in developing, maintaining, and optimizing WordPress websites, I specialize in converting Figma/PSD/XD designs into high-performance, responsive, and user-friendly web experiences. I have successfully delivered **50+ WordPress projects** across multiple industries, focusing on clean UI, fast performance, and scalable functionality.
 
